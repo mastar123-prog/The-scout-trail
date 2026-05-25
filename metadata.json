@@ -1,0 +1,6 @@
+{
+  "name": "Scout Camp Tower of Doom",
+  "description": "An interactive, scout-themed rogue-like card and trivia puzzle game inspired by Blooket's Tower of Doom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
